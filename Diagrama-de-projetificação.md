@@ -16,5 +16,5 @@ As raias como são chamadas as divisões de piscinas na natação, aqui ocupam o
 
 ![Diagrama de Atividade do Cantor](https://github.com/user-attachments/assets/a4e25e69-da2c-472c-a612-a086839f3873)
 
-## Raias
+## Raias:
 Aqui podemos observar que há apenas uma raia, nela é mostrado de forma mais detalhada a ação do `Cantor`, desde sua checagem inicial até o pagamento, sem a mostrar a relação que o `Cantor` tem com seu contratante.  
