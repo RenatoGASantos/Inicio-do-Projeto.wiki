@@ -35,3 +35,29 @@ As raias como são chamadas as divisões de piscinas na natação, aqui ocupam o
 Aqui podemos observar que há apenas uma raia, nela é mostrado de forma mais detalhada a ação do `Cantor`, desde sua checagem inicial até o pagamento, sem a mostrar a relação que o `Cantor` tem com seu contratante.  
 
 ![Diagrama de Atividade do Cantor](https://github.com/user-attachments/assets/a4e25e69-da2c-472c-a612-a086839f3873)
+
+## Classes:
+
+Na imagem pode ser visto seis blocos que se conectam, do lado esquerdo pode se observar dois blocos que não se conectam diretamente, que indicam os usuários sendo eles [[cantor]] e [[contratante]], no meio pode se observar outros dois blocos sendo eles, [[plataforma]] representando onde fica a aplicação, e [[calendário]] que seria a funcionalidade de um calendário virtual, na direita temos mais dois blocos que são eles [[compromisso]] que seria a escolha da data e o [[contrato]] a confirmação do acordo.
+
+### Usuário:
+
+Pode se observar que tanto os blocos `cantor` e `contratante` tem as mesmas propriedades e funções, que são nome de usuário e login, e uma função para  escolher a data, porém são conectadas a blocos diferentes pois suas funcionalidades são aplicadas em camadas diferentes.
+
+### Calendário:
+
+O calendário tem propriedades para guardar a data, a disponibilidade de marcar compromisso, como se pode fazer um show no dia ou se não, o calendário é conectado com o `cantor` pela função.  
+
+### Compromisso:
+
+Este bloco guarda as informações do `calendário`, como a data, horário e informações sobre o local caso queira ser mostrado.
+
+### Plataforma:
+
+Esse bloco seria o bloco principal, ele tem como sua principal função de conectar todos os blocos, tendo um array para guardar os dados dos usuários, a disponibilidade dos usuários no caso os cantores, e duas funções para adicionar novos usuários, e fazer contratos.
+ 
+### Contrato
+
+Neste bloco que pode ser considerado o final pois ele finaliza o requerimento, tendo o preço e a disponibilidade como informações para a confirmação e as funções de pagamento e recebimento dos envolvidos.
+
+![Cópia do Diagrama sem nome drawio (1)](https://github.com/user-attachments/assets/4f2bf4b7-193d-4dff-bfaa-d9625b1a8e5d)
