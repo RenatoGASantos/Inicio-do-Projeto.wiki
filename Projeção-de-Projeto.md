@@ -38,7 +38,7 @@ Aqui podemos observar que há apenas uma raia, nela é mostrado de forma mais de
 
 ## Classes:
 
-Na imagem pode ser visto seis blocos que se conectam, do lado esquerdo pode se observar dois blocos que não se conectam diretamente, que indicam os usuários sendo eles [[cantor]] e [[contratante]], no meio pode se observar outros dois blocos sendo eles, [[plataforma]] representando onde fica a aplicação, e [[calendário]] que seria a funcionalidade de um calendário virtual, na direita temos mais dois blocos que são eles [[compromisso]] que seria a escolha da data e o [[contrato]] a confirmação do acordo.
+Na imagem pode ser visto seis blocos que se conectam, do lado esquerdo pode se observar dois blocos que não se conectam diretamente, que indicam os usuários sendo eles `cantor` e `contratante`, no meio pode se observar outros dois blocos sendo eles, `plataforma` representando onde fica a aplicação, e `calendário` que seria a funcionalidade de um calendário virtual, na direita temos mais dois blocos que são eles `compromisso` que seria a escolha da data e o `contrato` a confirmação do acordo.
 
 ### Usuário:
 
