@@ -61,3 +61,4 @@ Esse bloco seria o bloco principal, ele tem como sua principal função de conec
 Neste bloco que pode ser considerado o final pois ele finaliza o requerimento, tendo o preço e a disponibilidade como informações para a confirmação e as funções de pagamento e recebimento dos envolvidos.
 
 ![Cópia do Diagrama sem nome drawio (1)](https://github.com/user-attachments/assets/4f2bf4b7-193d-4dff-bfaa-d9625b1a8e5d)
+<img width="761" height="401" alt="aaaaaa drawio" src="https://github.com/user-attachments/assets/a85e3a8a-3a66-47e9-97e5-d8ab8f890301" />
