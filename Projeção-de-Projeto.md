@@ -54,6 +54,6 @@ Este bloco guarda as informações do `cantor`, no caso são as músicas, e o re
 
 ### Evento:
 
-Neste bloco que pode ser considerado o final pois ele finaliza o requerimento, tendo o preço, horário a localização, o nome de quem será contratado, e tem a função de pagar e receber, enviando a conta para um ea transferência para o outro.
+Este bloco pode ser considerado o final, pois ele finaliza o requerimento e apresenta, o preço, horário, localização, nome do envolvido, em suas funções há entre elas, efetuar pagamento, se referindo ao contratante e receber o pagamento que sério o que o cantor receberia, concluindo as transferências.
 
 <img width="761" height="401" alt="aaaaaa drawio" src="https://github.com/user-attachments/assets/a85e3a8a-3a66-47e9-97e5-d8ab8f890301" />
