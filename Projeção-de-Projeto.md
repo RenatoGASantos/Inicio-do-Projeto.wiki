@@ -42,23 +42,18 @@ Na imagem pode ser visto seis blocos que se conectam, do lado esquerdo pode se o
 
 ### Usuário:
 
-Pode se observar que tanto os blocos `cantor` e `contratante` tem as mesmas propriedades e funções, que são nome de usuário e login, e uma função para  escolher a data, porém são conectadas a blocos diferentes pois suas funcionalidades são aplicadas em camadas diferentes.
+Pode se observar que são os blocos `cantor` e `contratante` que tem propriedades que são nome de usuário e login, suas diferenças são nos objetivos, pois o cantor necessita de mais funções para escolher repertório,  data disponível e "apelido", porém a necessidade de escolher a data tem objetivos diferentes, o do cantor como dito antes tem o objetivo de determinar a disponibilidade enquanto o contratante a de determinar um compromisso.
 
-### Calendário:
+### Agenda:
 
-O calendário tem propriedades para guardar a data, a disponibilidade de marcar compromisso, como se pode fazer um show no dia ou se não, o calendário é conectado com o `cantor` pela função.  
+A agenda tem propriedades para guardar a data, a disponibilidade de marcar compromisso, como se pode fazer um show no dia ou se não, e a determinar um show. 
 
-### Compromisso:
+### Repertório:
 
-Este bloco guarda as informações do `calendário`, como a data, horário e informações sobre o local caso queira ser mostrado.
+Este bloco guarda as informações do `cantor`, no caso são as músicas, e o repertório que o cantor já tem disponível caso se procure diretamente pelo gênero específico.
 
-### Plataforma:
+### Evento:
 
-Esse bloco seria o bloco principal, ele tem como sua principal função de conectar todos os blocos, tendo um array para guardar os dados dos usuários, a disponibilidade dos usuários no caso os cantores, e duas funções para adicionar novos usuários, e fazer contratos.
- 
-### Contrato
+Neste bloco que pode ser considerado o final pois ele finaliza o requerimento, tendo o preço, horário a localização, o nome de quem será contratado, e tem a função de pagar e receber, enviando a conta para um ea transferência para o outro.
 
-Neste bloco que pode ser considerado o final pois ele finaliza o requerimento, tendo o preço e a disponibilidade como informações para a confirmação e as funções de pagamento e recebimento dos envolvidos.
-
-![Cópia do Diagrama sem nome drawio (1)](https://github.com/user-attachments/assets/4f2bf4b7-193d-4dff-bfaa-d9625b1a8e5d)
 <img width="761" height="401" alt="aaaaaa drawio" src="https://github.com/user-attachments/assets/a85e3a8a-3a66-47e9-97e5-d8ab8f890301" />
